@@ -2,6 +2,8 @@
 
 面向高校教学场景的前后端分离课程设计项目，覆盖学生、教师、课程、教学班、成绩审核发布、学生查询和统计分析。后端使用 Spring Boot 4，前端使用 Vue 3，提供 MySQL 8 脚本与 Docker Compose 部署文件。
 
+GitHub 仓库：https://github.com/1120245688/grade-management-system
+
 ## 1. 技术栈
 
 - 后端：JDK 21、Spring Boot 4.0、Spring Security、JWT、MyBatis、Maven。
@@ -141,20 +143,20 @@ cd frontend && npm run build
 
 源码提交不包含 `target`、`node_modules`、`dist` 和本地 IDE 文件。SQL 可单独提交，也可用 `sql/init.sql` 一次完成初始化。
 
-## 9. GitHub 上传
+## 9. GitHub 仓库
 
-在本项目目录初始化 Git 后，将远程地址替换为自己的仓库：
+项目源码已上传至公开仓库：
 
-```bash
-git init
-git add .
-git commit -m "完成大学成绩管理系统"
-git branch -M main
-git remote add origin https://github.com/你的账号/grade-management-system.git
-git push -u origin main
+```text
+https://github.com/1120245688/grade-management-system
 ```
 
-仓库地址需要由项目提交人本人提供，不应在文档中虚构。
+默认分支为 `main`。克隆项目：
+
+```bash
+git clone https://github.com/1120245688/grade-management-system.git
+cd grade-management-system
+```
 
 ## 10. 常见问题
 
