@@ -1,0 +1,3 @@
+import { defineStore } from 'pinia'
+import { login, me } from '../api'
+export const useUserStore = defineStore('user',{state:()=>({token:localStorage.getItem('grade_token')||'',user:JSON.parse(localStorage.getItem('grade_user')||'null')}),actions:{async signIn(form){const data=await login(form);this.token=data.token;this.user=data.user;localStorage.setItem('grade_token',data.token);localStorage.setItem('grade_user',JSON.stringify(data.user));return data.user},async refresh(){this.user=await me();localStorage.setItem('grade_user',JSON.stringify(this.user))},logout(){this.token='';this.user=null;localStorage.removeItem('grade_token');localStorage.removeItem('grade_user')}}})
